@@ -1,0 +1,15 @@
+@font-face {
+    font-family: "Yoki Grande";
+    src: url("../fonts/YokiGrande-Medium.woff2") format("woff2"),
+         url("../fonts/YokiGrande-Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Yoki Grande";
+    src: url("../fonts/YokiGrande-Bold.woff2") format("woff2"),
+         url("../fonts/YokiGrande-Bold.woff") format("woff");
+    font-weight: 700;
+    font-style: normal;
+}
