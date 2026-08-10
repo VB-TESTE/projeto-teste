@@ -1,0 +1,13 @@
+/* Variables */
+:root{
+    /* Cores */
+    --color-primary: #FFF200;
+    --color-secondary: #FF222C;
+
+    --color-white: #FAFAFA;
+    --color-black: #0E0101;
+
+    /* Fontes */
+    --font-primary: "Yoki Grande", sans-serif;
+}
+
