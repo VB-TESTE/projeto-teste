@@ -64,7 +64,7 @@
     max-width: 34%;
     position: absolute;
     left: 33%;
-    bottom: 0.1%;
+    bottom: -1%;
 }
 
 .pack{
@@ -101,6 +101,46 @@
     position: absolute;
     right: 1%;
     top: 1%;
+}
+
+/* Como Participar */
+#comoParticipar{
+    height: auto;
+    background-color: var(--color-secondary);
+}
+
+.passo-image{
+    width: 100%;
+    height: auto;
+}
+
+.comoParticipar-pack{
+    height: auto;
+    width: 500px;
+    max-width: 95%;
+}
+
+.produtos_participantes{
+    width: 500px;
+    height: 50px;
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+    font-family: var(--font-primary);
+    font-size: 30px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a.produtos_participantes{
+    text-align: center;
+}
+
+.comoPartipar_titulo{
+    color: var(--color-white);
+    font-family: var(--font-primary);
+    font-size: 55px;
+    text-transform: uppercase;
 }
 
 @media screen and (min-width: 647px) and (max-width: 991px){
@@ -144,7 +184,8 @@
         background-repeat: no-repeat;
         display: block;
         height: 100vh;
-        width: 100vw;
+        width: 646px;
+        max-width: 100ve;
     }
 
     .elementos_mobile{
@@ -152,7 +193,7 @@
         width: 600px;
         max-width: 47%;
         position: absolute;
-        bottom: 0.1%;
+        bottom: -1%;
         left: 25%;
     }
 }
