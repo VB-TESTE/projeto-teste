@@ -31,7 +31,7 @@
 }
 
 /* Hero */
-.background_mobile{
+.background_mobile, .elementos_mobile, .elementos_tablet{
     display: none;
 }
 
@@ -43,6 +43,7 @@
 .background_desktop{
     background-image: url('../assets/background/background_1913_desktop.webp');
     background-position: center;
+    background-size: cover;
     background-repeat: no-repeat;
     height: 100vh;
     width: 100vw;
@@ -54,12 +55,12 @@
     max-width: 30%;
     position: absolute;
     left: 0.1%;
-    top: 20%;
+    top: 34%;
 }
 
 .modelo{
-    height: 95%;
-    width: 651px;
+    height: 85%;
+    width: 500px;
     max-width: 34%;
     position: absolute;
     left: 33%;
@@ -72,13 +73,13 @@
     max-width: 30%;
     position: absolute;
     right: 0.1%;
-    top: 20%;
+    top: 34%;
 }
 
 .moeda_01{
     position: absolute;
     left: -5%;
-    top: -12%;
+    top: -2%;
     width: 200px;
     height: auto;
 }
@@ -86,7 +87,7 @@
 .moeda_02{
     position: absolute;
     bottom: -5%;
-    left: 5%;
+    left: 1%;
     --animate-duration: 15s;
 }
 
@@ -102,7 +103,24 @@
     top: 1%;
 }
 
-@media (max-width: 991px){
+@media screen and (min-width: 647px) and (max-width: 991px){
+    /* Hero */
+    .selo, .pack, .modelo{
+        display: none;
+    }
+
+    .elementos_tablet{
+        display: block;
+        height: 85%;
+        width: 850px;
+        max-width: 90%;
+        position: absolute;
+        left: 5%;
+        bottom: -1.9%;
+    }
+}
+
+@media (max-width: 646px){
 
     /* Menu de navegação */
     #items_menu{
@@ -110,5 +128,32 @@
     }
 
     /* Hero */
+
+    .background_desktop, .selo, .modelo, .pack, .elementos_tablet{
+        display: none;
+    }
+
+    .elementos_mobile{
+        display: block;
+    }
+
+    .background_mobile{
+        background-image: url('../assets/background/background_1672_mobile_webp.webp');
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: block;
+        height: 100vh;
+        width: 100vw;
+    }
+
+    .elementos_mobile{
+        height: 85%;
+        width: 600px;
+        max-width: 47%;
+        position: absolute;
+        bottom: 0.1%;
+        left: 25%;
+    }
 }
 
